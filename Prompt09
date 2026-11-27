@@ -18,3 +18,28 @@ Participant Availability: [Enter availability]
 Scheduling Constraints: [Enter restrictions]
 
 Output: Return the valid meeting time slot or NO_AVAILABLE_SLOT.
+
+Test Cases:
+
+10–11 AM, 11 AM–12 PM, 2–3 PM	1 hour	All available at 10–11 AM	No restrictions	
+10:00 AM – 11:00 AM
+9–10 AM, 10–11 AM, 2–3 PM	1 hour	All available at 10–11 AM	Before 12 PM	
+10:00 AM – 11:00 AM
+10–11 AM, 1–2 PM, 3–4 PM	1 hour	All available at 3–4 PM	After 2 PM
+3:00 PM – 4:00 PM
+9–10 AM, 11 AM–12 PM	2 hours	All available	2-hour continuous meeting required
+NO_AVAILABLE_SLOT
+10–11 AM, 11 AM–12 PM, 2–3 PM	1 hour	Participant A available 10–11 AM; B available 2–3 PM	No restrictions	
+NO_AVAILABLE_SLOT
+9–10 AM, 10–11 AM, 11 AM–12 PM	1 hour	All available at 9–10 AM	Before 11 AM	
+9:00 AM – 10:00 AM
+1–2 PM, 2–3 PM, 4–5 PM	1 hour	All available at 4–5 PM	Before 4 PM
+NO_AVAILABLE_SLOT
+10–12 AM, 1–3 PM	2 hours	All available at 10 AM–12 PM	No restrictions	
+10:00 AM – 12:00 PM
+9–10 AM, 11 AM–12 PM	30 minutes	All available at 11 AM	No restrictions	
+11:00 AM – 12:00 PM
+Available slots are empty.	
+NO_AVAILABLE_SLOT
+Meeting duration is 3 hours, but all slots are 1 hour long.
+NO_AVAILABLE_SLOT
