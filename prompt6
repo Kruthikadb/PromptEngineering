@@ -25,3 +25,25 @@ INSUFFICIENT_DATA
 Input: Academic Score: [Enter score] Annual Family Income: [Enter income]
 
 Output: Return exactly one of the three allowed labels.
+
+Test Cases:
+
+85%	₹2,99,999	
+ELIGIBLE
+84.5%	₹3,00,000	
+NOT_ELIGIBLE
+90%	₹3,00,000
+ELIGIBLE
+85%	₹3,00,001	
+NOT_ELIGIBLE
+Missing	₹3,00,001	
+INSUFFICIENT_DATA
+84.99%	₹2,00,000	
+NOT_ELIGIBLE
+85.01%	₹2,99,999	
+ELIGIBLE
+86%	₹0	ELIGIBLE
+0%	₹1,00,000
+NOT_ELIGIBLE
+95%	₹5,00,000	
+NOT_ELIGIBLE
