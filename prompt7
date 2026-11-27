@@ -16,3 +16,29 @@ Return exactly one label without explanation.
 Patient Query: [Enter symptoms]
 
 Output: EMERGENCY, URGENT, ROUTINE, or INSUFFICIENT_DATA.
+
+Test Cases:
+I have severe chest pain.	
+EMERGENCY
+I am having difficulty breathing.	
+EMERGENCY
+I suddenly developed a severe headache.	
+EMERGENCY
+I have severe chest pain and sweating.	
+EMERGENCY
+I cannot breathe properly and feel faint.	
+EMERGENCY
+I have a high fever and persistent vomiting.	
+URGENT
+I have been vomiting continuously since morning.	
+URGENT
+My fever has been very high for two days.
+URGENT
+I have severe stomach pain and repeated vomiting.
+URGENT
+I have a high fever and severe weakness.	
+URGENT
+I have a mild headache.	
+ROUTINE
+I have a slight cough and cold.	
+ROUTINE
