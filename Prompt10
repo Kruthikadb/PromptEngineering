@@ -14,3 +14,34 @@ Ensure every statement is based on the given information.
 Input: [Enter your project or achievement description]
 
 Output: Generate up to two ATS-friendly resume bullet points.
+
+Test Cases:
+Developed a student management system using Java and MySQL.
+ATS-friendly bullets highlighting development, Java, and MySQL.
+
+Created a personal portfolio website using HTML, CSS, and JavaScript.	
+Bullets highlighting website development and frontend technologies.
+
+Completed a Python internship at ABC Company for 2 months.	
+Bullets highlighting internship experience and Python skills.
+
+Developed an online shopping website with login and payment features.	
+Bullets highlighting e-commerce development and functionality.
+
+Created a library management system using C.
+Bullets highlighting system development and C programming.
+
+Designed a responsive website using Bootstrap.
+Bullets highlighting responsive web design and Bootstrap.
+
+Built a calculator application using Java.	
+Bullets highlighting application development and Java.
+
+Developed a weather application using an API.	
+Bullets highlighting API integration and application development.
+
+Created a database for employee records using SQL.	
+Bullets highlighting database design and SQL.
+
+Participated in a college-level coding competition.	
+Bullets highlighting competition participation without inventing rankings.
